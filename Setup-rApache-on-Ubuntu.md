@@ -1,5 +1,3 @@
-# handlr
-
 ###  Pre-requisites
 * aws ec2 instance (or similar) running Ubuntu 16.04
 * Port 80 is open

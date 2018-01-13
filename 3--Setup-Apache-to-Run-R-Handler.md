@@ -23,7 +23,7 @@ sudo vi /etc/apache2/sites-enabled/example.conf
 
 Change it to the following:
 
-```
+```apache
 # this loads the rApache module that is required for subsequent rApache directives
 LoadModule R_module /usr/lib/apache2/modules/mod_R.so
 

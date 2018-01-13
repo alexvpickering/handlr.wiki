@@ -6,5 +6,18 @@ Apache is run as user `www-data` and cannot find packages installed in a differe
 # need write permission for the desired directory
 sudo R
 install.packages('jsonlite', lib='/usr/local/lib/R/site-library')
+q('no')
 ```
+
+`devtools` is useful for installing packages that we are developing on github
+```
+# devtools dependencies
+sudo apt install libssl-dev
+sudo apt install libcurl4-openssl-dev
+
+sudo R
+install.packages('devtools', lib='/usr/local/lib/R/site-library')
+q('no')
+```
+
 

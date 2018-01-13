@@ -1,7 +1,7 @@
 ### Directory/Script Setup
 
 Create the R file that will be run by Apache:
-```
+```bash
 sudo mkdir /var/www/R
 sudo touch /var/www/R/entry.R
 sudo vi /var/www/R/entry.R

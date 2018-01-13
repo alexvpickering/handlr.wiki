@@ -16,7 +16,7 @@ sudo apt-get update
 sudo apt-get install libapache2-mod-r-base
 ```
 
-Print tail of **Apache error logs**
+To print tail of Apache error logs:
 ```
 tail /var/log/apache2/error.log
 ```

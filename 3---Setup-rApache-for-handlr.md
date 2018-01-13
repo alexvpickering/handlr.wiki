@@ -24,7 +24,7 @@ To enable the new site run:
 
 ```
 # this creates a symbolic link in /etc/apache2/sites-enabled/
-sudo a2ensite /etc/apache2/sites-available/handlr.conf
+sudo a2ensite handlr
 
 # tells Apache to re-read config files
 sudo service apache2 reload

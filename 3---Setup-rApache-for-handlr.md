@@ -29,5 +29,3 @@ sudo a2ensite /etc/apache2/sites-available/handlr.conf
 # tells Apache to re-read config files
 sudo service apache2 reload
 ```
-
-Open your browser and navigate to http://<your_domain_name_or_ip_address>/RApacheInfo

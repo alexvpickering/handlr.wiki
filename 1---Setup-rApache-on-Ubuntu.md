@@ -55,6 +55,8 @@ sudo service apache2 reload
 
 Open your browser and navigate to http://<your_domain_name_or_ip_address>/RApacheInfo
 
+You should see something like [this](http://rapache.net/RApacheInfo.html)
+
 If you got this far congratulations!
 
 Further Reading

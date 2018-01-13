@@ -5,7 +5,7 @@
 
 ###  Install Apache and rApache
 
-```
+```vim
 sudo apt update
 sudo apt install apache2
 ```

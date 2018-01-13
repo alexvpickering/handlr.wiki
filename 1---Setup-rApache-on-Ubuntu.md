@@ -16,6 +16,11 @@ sudo apt-get update
 sudo apt-get install libapache2-mod-r-base
 ```
 
+**Print tail of Apache error logs**
+```
+tail /var/log/apache2/error.log
+```
+
 
 ###  Add and Enable Site
 

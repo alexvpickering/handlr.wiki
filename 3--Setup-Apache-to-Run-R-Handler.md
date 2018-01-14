@@ -28,7 +28,7 @@ Change it to the following:
 LoadModule R_module /usr/lib/apache2/modules/mod_R.so
 
 # <Location> defines behavior for urls
-<Location /handlr>
+<Location /api>
         # r-handler is an rApache directive
         # it specifies that we want to run a R file
         SetHandler r-handler
@@ -38,5 +38,5 @@ LoadModule R_module /usr/lib/apache2/modules/mod_R.so
 </Location>
 ```
 
-Save and exit and reload the configuration by running `sudo service apache2 reload`. If you navigate to http://<your_server_ip_or_domain_name>/handlr you should see our `cat` message.
+Save and exit and reload the configuration by running `sudo service apache2 reload`. If you navigate to http://<your_server_ip_or_domain_name>/api you should see our `cat` message.
 

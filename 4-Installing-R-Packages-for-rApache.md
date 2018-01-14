@@ -9,7 +9,9 @@ install.packages('jsonlite', lib='/usr/local/lib/R/site-library')
 q('no')
 ```
 
-`devtools` is useful for installing packages that we are developing on github:
+`devtools` is useful for installing packages that we are developing on github
+`sys` allows us to run our api endpoints inside R processes with defined resource limits
+
 ```
 # devtools dependencies
 sudo apt install libssl-dev
@@ -17,6 +19,7 @@ sudo apt install libcurl4-openssl-dev
 
 sudo R
 install.packages('devtools', lib='/usr/local/lib/R/site-library')
+install.packages('sys', configure.vars = 'NO_APPARMOR=1', lib='/usr/local/lib/R/site-library')
 q('no')
 ```
 

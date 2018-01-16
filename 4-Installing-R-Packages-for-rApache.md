@@ -12,14 +12,18 @@ q('no')
 `devtools` is useful for installing packages that we are developing on github
 `sys` allows us to run our api endpoints inside R processes with defined resource limits
 
-```
+```R
 # devtools dependencies
 sudo apt install libssl-dev
 sudo apt install libcurl4-openssl-dev
 
 sudo R
+# for installing our api (R package) from github
 install.packages('devtools', lib='/usr/local/lib/R/site-library')
+
+# for defining resource limits for R endpoints
 install.packages('sys', configure.vars = 'NO_APPARMOR=1', lib='/usr/local/lib/R/site-library')
+
 q('no')
 ```
 

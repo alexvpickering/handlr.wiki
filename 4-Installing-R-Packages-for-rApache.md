@@ -24,6 +24,9 @@ install.packages('devtools', lib='/usr/local/lib/R/site-library')
 # for defining resource limits for R endpoints
 install.packages('sys', configure.vars = 'NO_APPARMOR=1', lib='/usr/local/lib/R/site-library')
 
+# for encoding/decoding JSON web tokens (used to restrict endpoints to loged-in users)
+install.packages(c('jose', 'openssl'), lib='/usr/local/lib/R/site-library')
+
 q('no')
 ```
 

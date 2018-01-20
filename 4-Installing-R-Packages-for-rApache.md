@@ -5,7 +5,11 @@ Apache is run as user `www-data` and cannot find packages installed in a differe
 ```R
 # need write permission for the desired directory
 sudo R
-install.packages('jsonlite', lib='/usr/local/lib/R/site-library')
+
+# run this after starting R to install new packages for rApache
+.libPaths('/usr/local/lib/R/site-library')
+
+install.packages('jsonlite')
 q('no')
 ```
 
@@ -19,13 +23,13 @@ sudo apt install libcurl4-openssl-dev
 
 sudo R
 # for installing our api (R package) from github
-install.packages('devtools', lib='/usr/local/lib/R/site-library')
+install.packages('devtools')
 
 # for defining resource limits for R endpoints
-install.packages('sys', configure.vars = 'NO_APPARMOR=1', lib='/usr/local/lib/R/site-library')
+install.packages('sys', configure.vars = 'NO_APPARMOR=1')
 
 # for encoding/decoding JSON web tokens (used to restrict endpoints to loged-in users)
-install.packages(c('jose', 'openssl'), lib='/usr/local/lib/R/site-library')
+install.packages(c('jose', 'openssl'))
 
 q('no')
 ```

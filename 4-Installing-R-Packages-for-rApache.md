@@ -22,6 +22,8 @@ sudo apt install libssl-dev
 sudo apt install libcurl4-openssl-dev
 
 sudo R
+.libPaths('/usr/local/lib/R/site-library')
+
 # for installing our api (R package) from github
 install.packages('devtools')
 

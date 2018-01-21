@@ -1,4 +1,2 @@
-Instead of our simple `cat('Your First rA`
+Instead of our simple `cat('Your first R script executed by Apache!')` from [step 3](https://github.com/alexvpickering/handlr/wiki/3--Setup-Apache-to-run-R-functions)
 
-
-https://github.com/alexvpickering/handlr/wiki/3--Setup-Apache-to-run-R-functions

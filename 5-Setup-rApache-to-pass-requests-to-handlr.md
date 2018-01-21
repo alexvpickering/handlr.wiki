@@ -21,13 +21,12 @@ open <- list(authr = c('add_user',
                        'forgot_password',
                        'reset_password'))
 
-# SERVER and GET variables are created by rApache
+# pass request to handlr
 tryCatch(
   handlr::handle(SERVER, GET, packages, open),
   error = function(e) {setStatus(500L); print(e)})
 
+# SERVER, GET, DONE, and setStatus are created by rApache
 DONE
 ```
-
-
 

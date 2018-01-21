@@ -1,4 +1,4 @@
-Instead of our simple `cat('Your first R script executed by Apache!')` from [step 3](https://github.com/alexvpickering/handlr/wiki/3--Setup-Apache-to-run-R-functions), lets setup rApache to pass requests to `handlr`:
+Instead of our simple `cat('Your first R script executed by Apache!')` from [step 2](https://github.com/alexvpickering/handlr/wiki/2--Setup-Apache-to-run-R-functions), lets setup rApache to pass requests to `handlr`:
 
 `sudo vi /var/www/R/entry.R`
 

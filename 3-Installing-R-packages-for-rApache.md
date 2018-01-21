@@ -24,10 +24,10 @@ sudo apt install libcurl4-openssl-dev
 sudo R
 .libPaths('/usr/local/lib/R/site-library')
 
-# for installing our api (R package) from github
+# for installing packages from github
 install.packages('devtools')
 
-# install handlr and authr
+# install handlr
 devtools::install_github('alexvpickering/handlr')
 
 q('no')

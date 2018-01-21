@@ -30,6 +30,6 @@ DONE
 
 You should now be able to navigate to `http://<YOUR_DOMAIN_OR_IP_ADDRESS>/api/rd3server/abcs` which will send a GET request and return some randomly generated letters.
 
-To see a live example go to `http://alexvpickering.com/rd3/` and click the image with `abc` in it.
+To see a live example go to http://alexvpickering.com/rd3/ and click the image with `abc` in it.
 
 [rApache documentation](http://rapache.net/manual.html#Installation) on variables/functions

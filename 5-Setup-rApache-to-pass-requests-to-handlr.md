@@ -7,9 +7,9 @@ Now paste the following:
 ```R
 setHeader(header = "X-Powered-By", value = "rApache")
 
-# read R environmental variables
+# read R environmental variables (file created in next step)
 # see e.g. authr .Renviron template authr::open_templates()
-readRenviron('path/to/.Renviron')
+readRenviron('/var/www/R/.Renviron')
 
 # functions exported by 'packages' can be used as endpoints
 # see ?handlr::handle

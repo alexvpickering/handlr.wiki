@@ -7,7 +7,7 @@ sudo touch /var/www/R/email/vars.R
 sudo touch /var/www/R/email/forgot_pw.txt
 sudo touch /var/www/R/email/welcome.txt
 
-# fill out the above using the templates from authr:
+# fill out the above files using the templates from authr:
 authr::open_templates()
 ```
 

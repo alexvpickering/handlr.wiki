@@ -13,25 +13,19 @@ install.packages('jsonlite')
 q('no')
 ```
 
-`devtools` is useful for installing packages that we are developing on github
-`sys` allows us to run our api endpoints inside R processes with defined resource limits
+`ghit` is useful for installing packages that we are developing on github
 
 ```R
-# devtools dependencies
-sudo apt install libssl-dev
-sudo apt install libcurl4-openssl-dev
-
 sudo R
 .libPaths('/usr/local/lib/R/site-library')
 
 # for installing our api (R package) from github
-install.packages('devtools')
+install.packages('ghit')
 
 # for defining resource limits for R endpoints
 install.packages('sys', configure.vars = 'NO_APPARMOR=1')
 
-# for encoding/decoding JSON web tokens (used to restrict endpoints to loged-in users)
-install.packages(c('jose', 'openssl'))
+
 
 q('no')
 ```

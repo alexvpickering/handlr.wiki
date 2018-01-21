@@ -3,12 +3,12 @@ Instead of our simple `cat('Your first R script executed by Apache!')` from [ste
 First install `rd3server`:
 ```R
 sudo R
+.libPaths('/usr/local/lib/R/site-library')
+devtools::install_github('alexvpickering/rd3server')
 
 ```
 
-`sudo vi /var/www/R/entry.R`
-
-Now paste the following:
+Edit `/var/www/R/entry.R` as follows:
 
 ```R
 setHeader(header = "X-Powered-By", value = "rApache")
@@ -27,5 +27,7 @@ tryCatch(
 # SERVER, GET, DONE, and setStatus are created by rApache
 DONE
 ```
+
+You should now be able to navigate to `http://<YOUR_DOMAIN_OR_IP_ADDRESS>/api/rd3server/abcs` which will send a GET request and return some randomly generated letters.
 
 [rApache documentation](http://rapache.net/manual.html#Installation) on variables/functions

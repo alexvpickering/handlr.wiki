@@ -1,4 +1,10 @@
-Instead of our simple `cat('Your first R script executed by Apache!')` from [step 2](https://github.com/alexvpickering/handlr/wiki/2--Setup-Apache-to-run-R-functions), lets setup rApache to pass requests to `handlr`:
+Instead of our simple `cat('Your first R script executed by Apache!')` from [step 2](https://github.com/alexvpickering/handlr/wiki/2--Setup-Apache-to-run-R-functions), lets setup rApache to pass requests to `handlr`, which will run `rd3server::abcs`.
+
+First install `rd3server`:
+```R
+sudo R
+
+```
 
 `sudo vi /var/www/R/entry.R`
 
@@ -8,7 +14,7 @@ Now paste the following:
 setHeader(header = "X-Powered-By", value = "rApache")
 
 # functions exported by 'packages' can be used as endpoints
-packages <- 'your_package'
+packages <- 'rd3server'
 
 # try to pass request to handlr
 tryCatch(

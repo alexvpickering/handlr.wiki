@@ -21,9 +21,11 @@ open <- list(authr = c('add_user',
                        'forgot_password',
                        'reset_password'))
 
-# pass request to handlr
+# try to pass request to handlr
 tryCatch(
   handlr::handle(SERVER, GET, packages, open),
+
+  # if an error occurs send it as the response
   error = function(e) {setStatus(500L); print(e)})
 
 # SERVER, GET, DONE, and setStatus are created by rApache

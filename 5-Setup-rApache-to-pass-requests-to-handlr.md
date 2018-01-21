@@ -26,7 +26,8 @@ tryCatch(
   handlr::handle(SERVER, GET, packages, open),
 
   # if an error occurs send it as the response
-  error = function(e) {setStatus(500L); print(e)})
+  error = function(e) {setStatus(500L); print(e)}
+)
 
 # SERVER, GET, DONE, and setStatus are created by rApache
 DONE

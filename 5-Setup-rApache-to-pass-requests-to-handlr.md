@@ -33,3 +33,4 @@ tryCatch(
 DONE
 ```
 
+* see [rApache documentation](http://rapache.net/manual.html#Installation) on variables/functions

@@ -12,18 +12,12 @@ setHeader(header = "X-Powered-By", value = "rApache")
 readRenviron('/var/www/R/.Renviron')
 
 # functions exported by 'packages' can be used as endpoints
-# see ?handlr::handle
-packages <- 'authr'
+packages <- 'your_package'
 
-# 'open' functions can be accessed without authentication
-open <- list(authr = c('add_user',
-                       'login_user',
-                       'forgot_password',
-                       'reset_password'))
 
 # try to pass request to handlr
 tryCatch(
-  handlr::handle(SERVER, GET, packages, open),
+  handlr::handle(SERVER, GET, packages),
 
   # if an error occurs send it as the response
   error = function(e) {setStatus(500L); print(e)}
